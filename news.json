@@ -1,0 +1,292 @@
+{
+  "last_successful_check": "2026-11-26T04:48:43.446729+00:00",
+  "source_status": {
+    "telegram": {
+      "success": true,
+      "http_status": 200
+    },
+    "bestseller_channel": {
+      "success": true,
+      "http_status": 200
+    },
+    "seller_api_channel": {
+      "success": true,
+      "http_status": 200
+    }
+  },
+  "items": [
+    {
+      "id": "telegram:ozonmarketplace/3377",
+      "title": "📃 Готовы справки для получения льгот в банках",
+      "date": "2026-11-25T13:09:30+00:00",
+      "url": "https://t.me/ozonmarketplace/3377",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3376",
+      "title": "🏪 FBO: снизили тарифы за перемещение",
+      "date": "2026-11-25T10:35:55+00:00",
+      "url": "https://t.me/ozonmarketplace/3376",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/337",
+      "title": "😎 Что такое «аура», почему все уходят в «тильт» и как расшифровать слова нового поколения",
+      "date": "2026-11-24T12:26:31+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/337",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3375",
+      "title": "📃 Документы о происшествиях: списания, описи и справки",
+      "date": "2026-11-24T12:05:54+00:00",
+      "url": "https://t.me/ozonmarketplace/3375",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/336",
+      "title": "— Эта конфа полный лейм. Вокруг куча нормисов, прайм прошёл. Пойдём отсюда, а то я в тильте уже.",
+      "date": "2026-11-24T09:14:25+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/336",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/737",
+      "title": "/v3/product/list: 7 декабря 2026 года отключим параметр result.total в ответе метода. Переключитесь на result.total_items.",
+      "date": "2026-11-24T07:40:37+00:00",
+      "url": "https://t.me/OzonSellerAPI/737",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/736",
+      "title": "Обратите внимание: поле total в ответах ряда методов устарело. С 7 декабря 2026 года вместо него используйте total_items.",
+      "date": "2026-11-23T11:53:58+00:00",
+      "url": "https://t.me/OzonSellerAPI/736",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/735",
+      "title": "Опрос от Ozon: как вы работаете с Seller API и используете ли ИИ",
+      "date": "2026-11-23T10:03:24+00:00",
+      "url": "https://t.me/OzonSellerAPI/735",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/734",
+      "title": "Вебинар: Обновления витрины «Сервисы для бизнеса»",
+      "date": "2026-11-23T08:34:51+00:00",
+      "url": "https://t.me/OzonSellerAPI/734",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/331",
+      "title": "🫩 Почему вы устали к обеду и как перестать работать на корзину",
+      "date": "2026-11-20T14:51:23+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/331",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3371",
+      "title": "👕 Запускаем конкурс «Время Fashion» для тех, кто продаёт одежду, обувь и аксессуары",
+      "date": "2026-11-20T08:02:13+00:00",
+      "url": "https://t.me/ozonmarketplace/3371",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/733",
+      "title": "/v1/carriage/act-discrepancy/pdf; /v1/posting/cutoff/set: Обновили описание методов.",
+      "date": "2026-11-20T06:31:21+00:00",
+      "url": "https://t.me/OzonSellerAPI/733",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3368",
+      "title": "⚡️ Продлили льготы для fashion-товаров до 2028 (!) года",
+      "date": "2026-11-19T11:37:38+00:00",
+      "url": "https://t.me/ozonmarketplace/3368",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3360",
+      "title": "🔥 Разные истории, но за каждой — смелость создавать своё",
+      "date": "2026-11-19T09:04:48+00:00",
+      "url": "https://t.me/ozonmarketplace/3360",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/323",
+      "title": "🔥 Разные пути, но одно желание — создавать своё",
+      "date": "2026-11-19T09:03:50+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/323",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3359",
+      "title": "▶️ Ozon Fashion Day уже в эфире — скорее подключайтесь к трансляции",
+      "date": "2026-11-19T08:01:11+00:00",
+      "url": "https://t.me/ozonmarketplace/3359",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/322",
+      "title": "🫂 «В идеале нас вообще не должно быть»: честный разговор о работе фонда по системной поддержке людей с аутизмом",
+      "date": "2026-11-18T13:58:54+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/322",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/732",
+      "title": "Новые методы получения отчетов о реализации в Seller API",
+      "date": "2026-11-18T11:56:15+00:00",
+      "url": "https://t.me/OzonSellerAPI/732",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3358",
+      "title": "🎉 Встречайте финалистов конкурса «20 до 20»!",
+      "date": "2026-11-18T10:52:08+00:00",
+      "url": "https://t.me/ozonmarketplace/3358",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/731",
+      "title": "/v1/finance/realization/posting: Метод устаревает и будет отключён 17 января 2027 года. Переключитесь на /v1/report/finance/realization/list, /v1/report/finance/realization/number/",
+      "date": "2026-11-18T06:32:38+00:00",
+      "url": "https://t.me/OzonSellerAPI/731",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/321",
+      "title": "👕 Ozon Fashion Day: большая онлайн-встреча о fashion-продажах",
+      "date": "2026-11-17T13:54:57+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/321",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/730",
+      "title": "В Seller API появилась поддержка пломбирования товаров FBS",
+      "date": "2026-11-17T12:39:41+00:00",
+      "url": "https://t.me/OzonSellerAPI/730",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3357",
+      "title": "📆 FBS: время на отгрузку начнёт учитывать все дни недели",
+      "date": "2026-11-17T11:37:51+00:00",
+      "url": "https://t.me/ozonmarketplace/3357",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/729",
+      "title": "Переход на метод /v2/product/certificate/products/list",
+      "date": "2026-11-17T10:07:07+00:00",
+      "url": "https://t.me/OzonSellerAPI/729",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/320",
+      "title": "🏆 Знакомьтесь: финалисты «20 до 20»",
+      "date": "2026-11-16T16:30:29+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/320",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3356",
+      "title": "🧮 Как вырасти из самозанятости и не разориться на налогах",
+      "date": "2026-11-16T15:29:35+00:00",
+      "url": "https://t.me/ozonmarketplace/3356",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/728",
+      "title": "Напоминаем об актуальных сроках жизни ключей Seller API",
+      "date": "2026-11-16T11:01:22+00:00",
+      "url": "https://t.me/OzonSellerAPI/728",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/727",
+      "title": "Device Code Flow: авторизация для десктопных и серверных приложений",
+      "date": "2026-11-16T08:47:07+00:00",
+      "url": "https://t.me/OzonSellerAPI/727",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/726",
+      "title": "/v1/product/mismatches/list: Добавили бета-метод для получения информации о несоответствиях характеристик товаров.",
+      "date": "2026-11-16T08:46:58+00:00",
+      "url": "https://t.me/OzonSellerAPI/726",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/725",
+      "title": "/v2/product/certificate/products/list: Добавили новую версию метода для получения списка товаров, которые привязаны к сертификату.",
+      "date": "2026-11-13T08:40:50+00:00",
+      "url": "https://t.me/OzonSellerAPI/725",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/319",
+      "title": "Как продать губозакаточные машинки на волне нового фуд-тренда",
+      "date": "2026-11-12T11:10:38+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/319",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/724",
+      "title": "Запись вебинара «Ozon Доставка для продавцов: как подключать и работать в Seller API» доступна по ссылке",
+      "date": "2026-11-12T11:00:01+00:00",
+      "url": "https://t.me/OzonSellerAPI/724",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/318",
+      "title": "❤️ Заказать товар с другого конца страны и забрать его в пункте выдачи у дома — привычная часть жизни. За этим удобством — технологии и работа миллионов людей.",
+      "date": "2026-11-11T15:02:03+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/318",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/723",
+      "title": "/v2/actions/products: Добавили параметр products.action_price_before_auto_add в ответ метода.",
+      "date": "2026-11-11T11:46:55+00:00",
+      "url": "https://t.me/OzonSellerAPI/723",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/722",
+      "title": "/v2/cargoes/get; /v2/cargoes/delete; /v2/cargoes/delete/status; /v1/cargoes/transport/activate; /v1/cargoes/transport/activate/status; /v1/cargoes/transport/create; /v1/cargoes/tra",
+      "date": "2026-11-10T11:43:27+00:00",
+      "url": "https://t.me/OzonSellerAPI/722",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/721",
+      "title": "Вебинар Ozon Доставка для продавцов: как подключать и работать в Seller API ▶️",
+      "date": "2026-11-09T10:58:43+00:00",
+      "url": "https://t.me/OzonSellerAPI/721",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/719",
+      "title": "/v2/order/create: Добавили параметр buyer.email в запрос метода.",
+      "date": "2026-11-06T11:44:51+00:00",
+      "url": "https://t.me/OzonSellerAPI/719",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/718",
+      "title": "/v1/return/box/get-by-barcode: Добавили бета-метод для получения информации о возвратных коробках по штрихкоду с этикетки.",
+      "date": "2026-11-06T08:36:08+00:00",
+      "url": "https://t.me/OzonSellerAPI/718",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/716",
+      "title": "Напоминаем, сегодня, 2 ноября 2026 года, будут полностью отключены следующие устаревшие методы:",
+      "date": "2026-11-02T09:41:10+00:00",
+      "url": "https://t.me/OzonSellerAPI/716",
+      "source": "seller_api_channel"
+    }
+  ]
+}
