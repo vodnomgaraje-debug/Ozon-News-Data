@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-11-26T04:49:29.879300+00:00",
+  "last_successful_check": "2026-11-26T07:47:30.555310+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,13 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/738",
+      "title": "/v1/finance/accrual/postings; /v1/finance/accrual/by-day: Обновили описание методов.",
+      "date": "2026-11-26T07:03:04+00:00",
+      "url": "https://t.me/OzonSellerAPI/738",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:ozonmarketplace/3377",
       "title": "📃 Готовы справки для получения льгот в банках",
