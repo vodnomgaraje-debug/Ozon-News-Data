@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-11-26T07:47:30.555310+00:00",
+  "last_successful_check": "2026-11-27T07:45:38.053249+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,20 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:bestsellermedia_ozon/338",
+      "title": "❄️ Прогноз для предпринимателей на ближайшие три месяца: ожидается резкое потепление в деловых связях и осадки в виде свежих идей",
+      "date": "2026-11-26T15:17:49+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/338",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3378",
+      "title": "📢 Запускайте медийную рекламу и получайте бонусы",
+      "date": "2026-11-26T09:46:21+00:00",
+      "url": "https://t.me/ozonmarketplace/3378",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonsellerapi/738",
       "title": "/v1/finance/accrual/postings; /v1/finance/accrual/by-day: Обновили описание методов.",
