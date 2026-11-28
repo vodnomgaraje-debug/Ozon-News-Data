@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-11-27T07:45:38.053249+00:00",
+  "last_successful_check": "2026-11-28T07:38:29.941935+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3380",
+      "title": "📆 Зима в деловом режиме: где качать навыки и связи",
+      "date": "2026-11-27T14:12:08+00:00",
+      "url": "https://t.me/ozonmarketplace/3380",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/342",
+      "title": "🎉 5 статей для тех, у кого сегодня праздник",
+      "date": "2026-11-27T14:08:03+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/342",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3379",
+      "title": "✨ Ещё больше бонусов для fashion-продавцов",
+      "date": "2026-11-27T12:41:45+00:00",
+      "url": "https://t.me/ozonmarketplace/3379",
+      "source": "telegram"
+    },
     {
       "id": "telegram:bestsellermedia_ozon/338",
       "title": "❄️ Прогноз для предпринимателей на ближайшие три месяца: ожидается резкое потепление в деловых связях и осадки в виде свежих идей",
