@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-11-28T07:38:29.941935+00:00",
+  "last_successful_check": "2026-11-30T08:02:04.197269+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,13 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3382",
+      "title": "🦸‍♀️ Женщины — наши супергерои!",
+      "date": "2026-11-29T08:01:33+00:00",
+      "url": "https://t.me/ozonmarketplace/3382",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3380",
       "title": "📆 Зима в деловом режиме: где качать навыки и связи",
