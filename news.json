@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-01T08:53:50.678424+00:00",
+  "last_successful_check": "2026-12-02T08:55:49.855271+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,41 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/741",
+      "title": "/v1/product/marking/info/list; /v1/product/marking/gtin/add; /v1/product/marking/gtin/delete: Добавили бета-методы для работы с маркировкой.",
+      "date": "2026-12-02T08:01:00+00:00",
+      "url": "https://t.me/OzonSellerAPI/741",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/343",
+      "title": "📱 Сегодня их считают титанами электроники, а в 1938 году они торговали лапшой",
+      "date": "2026-12-01T14:28:19+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/343",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3390",
+      "title": "💬 Попробуйте аналитику упоминаний в соцсетях с Premium Pro",
+      "date": "2026-12-01T14:26:18+00:00",
+      "url": "https://t.me/ozonmarketplace/3390",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3385",
+      "title": "❤️ Подключите регулярную помощь фондам — и участвуйте в розыгрыше 500 000 бонусов",
+      "date": "2026-12-01T11:16:10+00:00",
+      "url": "https://t.me/ozonmarketplace/3385",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/740",
+      "title": "Уже на следующей неделе состоится вебинар, посвященный множественным изменениям платформы «Сервисы для бизнеса» (ранее «Магазин приложений»).",
+      "date": "2026-12-01T10:54:18+00:00",
+      "url": "https://t.me/OzonSellerAPI/740",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:ozonsellerapi/739",
       "title": "Аутентификация сервисных приложений через Client Credentials Flow",
