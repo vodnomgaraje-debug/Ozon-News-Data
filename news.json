@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-02T08:55:49.855271+00:00",
+  "last_successful_check": "2026-12-03T09:02:45.021723+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,48 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:bestsellermedia_ozon/351",
+      "title": "✨ Одна профессия, в которой умещается столько талантов",
+      "date": "2026-12-03T08:02:48+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/351",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3393",
+      "title": "Для покупателя онлайн-шопинг — это пара кликов. А для вас — сотни решений и задач каждый день.",
+      "date": "2026-12-03T08:00:09+00:00",
+      "url": "https://t.me/ozonmarketplace/3393",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3392",
+      "title": "⚡️ «Ингосстрах» запустил вторую волну выплат за повреждённые товары Страховая компания начала переводить деньги продавцам, чьи товары пострадали на наших объектах в Махачкале, Орен",
+      "date": "2026-12-02T16:16:54+00:00",
+      "url": "https://t.me/ozonmarketplace/3392",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/350",
+      "title": "🏆 Эксперты назвали «нишевый» словом 2026 года",
+      "date": "2026-12-02T15:42:50+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/350",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/349",
+      "title": "✍️ Синяя ручка, цель перевода и срок возврата: как составить расписку без ошибок",
+      "date": "2026-12-02T14:14:22+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/349",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3391",
+      "title": "⚡️ «Ингосстрах» запустил вторую волну выплат за повреждённые товары",
+      "date": "2026-12-02T13:16:35+00:00",
+      "url": "https://t.me/ozonmarketplace/3391",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonsellerapi/741",
       "title": "/v1/product/marking/info/list; /v1/product/marking/gtin/add; /v1/product/marking/gtin/delete: Добавили бета-методы для работы с маркировкой.",
@@ -377,13 +419,6 @@
       "title": "/v1/return/box/get-by-barcode: Добавили бета-метод для получения информации о возвратных коробках по штрихкоду с этикетки.",
       "date": "2026-11-06T08:36:08+00:00",
       "url": "https://t.me/OzonSellerAPI/718",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/716",
-      "title": "Напоминаем, сегодня, 2 ноября 2026 года, будут полностью отключены следующие устаревшие методы:",
-      "date": "2026-11-02T09:41:10+00:00",
-      "url": "https://t.me/OzonSellerAPI/716",
       "source": "seller_api_channel"
     }
   ]
