@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-03T09:02:45.021723+00:00",
+  "last_successful_check": "2026-12-04T07:50:52.248464+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3395",
+      "title": "🚛 FBS: дадим скидку за доп. отгрузку в СЦ",
+      "date": "2026-12-03T14:30:45+00:00",
+      "url": "https://t.me/ozonmarketplace/3395",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/744",
+      "title": "/v2/analytics/stock_on_warehouses: Метод устаревает и будет отключён 28 декабря 2026. Переключитесь на /v1/analytics/stocks.",
+      "date": "2026-12-03T12:33:23+00:00",
+      "url": "https://t.me/OzonSellerAPI/744",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/742",
+      "title": "Опрос от Ozon: как вы работаете с Seller API и используете ли ИИ",
+      "date": "2026-12-03T10:59:16+00:00",
+      "url": "https://t.me/OzonSellerAPI/742",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:bestsellermedia_ozon/351",
       "title": "✨ Одна профессия, в которой умещается столько талантов",
