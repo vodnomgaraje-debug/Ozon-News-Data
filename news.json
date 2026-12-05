@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-04T07:50:52.248464+00:00",
+  "last_successful_check": "2026-12-05T07:39:32.678738+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,48 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/746",
+      "title": "/v2/delivery/checkout: Пометили обязательными параметры delivery_type.courier.coordinates, delivery_type.courier.coordinates.latitude, delivery_type.courier.coordinates.longitude, ",
+      "date": "2026-12-05T05:07:01+00:00",
+      "url": "https://t.me/OzonSellerAPI/746",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/745",
+      "title": "⚠️ Обновлено",
+      "date": "2026-12-05T05:07:01+00:00",
+      "url": "https://t.me/OzonSellerAPI/745",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3398",
+      "title": "⚠️ Согласуйте документы для страховых выплат за Самару, Саратов и другие объекты",
+      "date": "2026-12-04T15:21:20+00:00",
+      "url": "https://t.me/ozonmarketplace/3398",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/352",
+      "title": "💭 «Зачем кого-то нанимать, если есть ИИ?» и ещё 6 мыслей, которые мешают бизнесу",
+      "date": "2026-12-04T15:04:45+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/352",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3397",
+      "title": "👕 Не покупайте одежду на Ozon — лучше заработайте на ней",
+      "date": "2026-12-04T11:12:55+00:00",
+      "url": "https://t.me/ozonmarketplace/3397",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3396",
+      "title": "🔥 Плюс к ауре и имба: зачем продавцу понимать сленг зумеров",
+      "date": "2026-12-04T08:38:12+00:00",
+      "url": "https://t.me/ozonmarketplace/3396",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3395",
       "title": "🚛 FBS: дадим скидку за доп. отгрузку в СЦ",
