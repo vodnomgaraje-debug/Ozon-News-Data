@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-05T07:39:32.678738+00:00",
+  "last_successful_check": "2026-12-07T08:02:27.197456+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -468,20 +468,6 @@
       "title": "Вебинар Ozon Доставка для продавцов: как подключать и работать в Seller API ▶️",
       "date": "2026-11-09T10:58:43+00:00",
       "url": "https://t.me/OzonSellerAPI/721",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/719",
-      "title": "/v2/order/create: Добавили параметр buyer.email в запрос метода.",
-      "date": "2026-11-06T11:44:51+00:00",
-      "url": "https://t.me/OzonSellerAPI/719",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/718",
-      "title": "/v1/return/box/get-by-barcode: Добавили бета-метод для получения информации о возвратных коробках по штрихкоду с этикетки.",
-      "date": "2026-11-06T08:36:08+00:00",
-      "url": "https://t.me/OzonSellerAPI/718",
       "source": "seller_api_channel"
     }
   ]
