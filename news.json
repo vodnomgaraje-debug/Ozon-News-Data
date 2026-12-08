@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-07T08:02:27.197456+00:00",
+  "last_successful_check": "2026-12-08T07:47:01.121605+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,20 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3401",
+      "title": "🚛 Ваши продажи рвутся за пределы маркетплейса? Мы уже в пути",
+      "date": "2026-12-07T14:28:21+00:00",
+      "url": "https://t.me/ozonmarketplace/3401",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3400",
+      "title": "🎉 Открыли продажи из Калининграда в другие регионы",
+      "date": "2026-12-07T11:55:54+00:00",
+      "url": "https://t.me/ozonmarketplace/3400",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonsellerapi/746",
       "title": "/v2/delivery/checkout: Пометили обязательными параметры delivery_type.courier.coordinates, delivery_type.courier.coordinates.latitude, delivery_type.courier.coordinates.longitude, ",
