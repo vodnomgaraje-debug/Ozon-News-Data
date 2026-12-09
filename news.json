@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-08T07:47:01.121605+00:00",
+  "last_successful_check": "2026-12-09T08:20:13.828319+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,34 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/747",
+      "title": "/v1/returns/list: Добавили значения DisputeClosed, NotAccepted, PotentiallyLost, WriteOff и CheckAtPickupPoint параметра filter.visual_status_name в запросе метода.",
+      "date": "2026-12-09T06:56:02+00:00",
+      "url": "https://t.me/OzonSellerAPI/747",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/353",
+      "title": "Как у вас обычно заканчивается встреча с таблицами?",
+      "date": "2026-12-08T14:54:45+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/353",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3403",
+      "title": "🏆 5 000 000 бонусов, эфиры на федеральном ТВ и другие мегапризы в конкурсе «Время Fashion»",
+      "date": "2026-12-08T13:35:08+00:00",
+      "url": "https://t.me/ozonmarketplace/3403",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3402",
+      "title": "💴 «Ингосстрах» переводит деньги за пострадавшие товары в Самаре и Саратове",
+      "date": "2026-12-08T11:01:47+00:00",
+      "url": "https://t.me/ozonmarketplace/3402",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3401",
       "title": "🚛 Ваши продажи рвутся за пределы маркетплейса? Мы уже в пути",
