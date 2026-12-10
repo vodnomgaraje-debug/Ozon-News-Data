@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-09T08:20:13.828319+00:00",
+  "last_successful_check": "2026-12-10T08:33:57.437498+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,34 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/749",
+      "title": "/v1/delivery/check: Убрали предупреждение об устаревании из описания метода.",
+      "date": "2026-12-10T06:31:21+00:00",
+      "url": "https://t.me/OzonSellerAPI/749",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3404",
+      "title": "📃 Как оформить расписку о получении денег: инструкция для бизнеса",
+      "date": "2026-12-09T14:26:43+00:00",
+      "url": "https://t.me/ozonmarketplace/3404",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/354",
+      "title": "👤 Как принимать решения в бизнесе и команде: 11 рабочих техник",
+      "date": "2026-12-09T14:09:55+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/354",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/748",
+      "title": "Приглашаем на вебинар про обновления «Сервисов для бизнеса» и переход на OAuth 2.0",
+      "date": "2026-12-09T10:44:01+00:00",
+      "url": "https://t.me/OzonSellerAPI/748",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:ozonsellerapi/747",
       "title": "/v1/returns/list: Добавили значения DisputeClosed, NotAccepted, PotentiallyLost, WriteOff и CheckAtPickupPoint параметра filter.visual_status_name в запросе метода.",
@@ -503,13 +531,6 @@
       "title": "/v2/cargoes/get; /v2/cargoes/delete; /v2/cargoes/delete/status; /v1/cargoes/transport/activate; /v1/cargoes/transport/activate/status; /v1/cargoes/transport/create; /v1/cargoes/tra",
       "date": "2026-11-10T11:43:27+00:00",
       "url": "https://t.me/OzonSellerAPI/722",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/721",
-      "title": "Вебинар Ozon Доставка для продавцов: как подключать и работать в Seller API ▶️",
-      "date": "2026-11-09T10:58:43+00:00",
-      "url": "https://t.me/OzonSellerAPI/721",
       "source": "seller_api_channel"
     }
   ]
