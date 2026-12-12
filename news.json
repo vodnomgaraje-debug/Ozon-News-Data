@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-11T08:17:11.951693+00:00",
+  "last_successful_check": "2026-12-12T22:29:14.745518+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,20 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:bestsellermedia_ozon/361",
+      "title": "⚖️ Когда доходит до суда, обиднее всего отправить иск не туда",
+      "date": "2026-12-11T13:39:45+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/361",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3406",
+      "title": "🔔 Новости и уведомления теперь отдельно от чатов",
+      "date": "2026-12-11T13:24:38+00:00",
+      "url": "https://t.me/ozonmarketplace/3406",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonsellerapi/751",
       "title": "Единая база знаний по интеграции с витриной «Сервисы для бизнеса»",
@@ -524,34 +538,6 @@
       "title": "/v2/product/certificate/products/list: Добавили новую версию метода для получения списка товаров, которые привязаны к сертификату.",
       "date": "2026-11-13T08:40:50+00:00",
       "url": "https://t.me/OzonSellerAPI/725",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/319",
-      "title": "Как продать губозакаточные машинки на волне нового фуд-тренда",
-      "date": "2026-11-12T11:10:38+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/319",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/724",
-      "title": "Запись вебинара «Ozon Доставка для продавцов: как подключать и работать в Seller API» доступна по ссылке",
-      "date": "2026-11-12T11:00:01+00:00",
-      "url": "https://t.me/OzonSellerAPI/724",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/318",
-      "title": "❤️ Заказать товар с другого конца страны и забрать его в пункте выдачи у дома — привычная часть жизни. За этим удобством — технологии и работа миллионов людей.",
-      "date": "2026-11-11T15:02:03+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/318",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/723",
-      "title": "/v2/actions/products: Добавили параметр products.action_price_before_auto_add в ответ метода.",
-      "date": "2026-11-11T11:46:55+00:00",
-      "url": "https://t.me/OzonSellerAPI/723",
       "source": "seller_api_channel"
     }
   ]
