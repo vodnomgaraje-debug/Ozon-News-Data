@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-12T22:29:14.745518+00:00",
+  "last_successful_check": "2026-12-13T21:56:37.606507+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -531,13 +531,6 @@
       "title": "/v1/product/mismatches/list: Добавили бета-метод для получения информации о несоответствиях характеристик товаров.",
       "date": "2026-11-16T08:46:58+00:00",
       "url": "https://t.me/OzonSellerAPI/726",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/725",
-      "title": "/v2/product/certificate/products/list: Добавили новую версию метода для получения списка товаров, которые привязаны к сертификату.",
-      "date": "2026-11-13T08:40:50+00:00",
-      "url": "https://t.me/OzonSellerAPI/725",
       "source": "seller_api_channel"
     }
   ]
