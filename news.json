@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-16T02:28:33.892423+00:00",
+  "last_successful_check": "2026-12-16T17:25:00.099243+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3421",
+      "title": "🎁 Новогодний стол накрыли, а что под ёлкой?",
+      "date": "2026-12-16T13:27:19+00:00",
+      "url": "https://t.me/ozonmarketplace/3421",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/367",
+      "title": "Приблизили новогоднее чудо для вас ✨",
+      "date": "2026-12-16T08:25:16+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/367",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3420",
+      "title": "🎉 Пока вы создаёте праздник для миллионов — мы накрыли новогодний стол для вас!",
+      "date": "2026-12-16T08:01:06+00:00",
+      "url": "https://t.me/ozonmarketplace/3420",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3414",
       "title": "🕓 Как работаем в новогодние праздники",
@@ -538,41 +559,6 @@
       "title": "Переход на метод /v2/product/certificate/products/list",
       "date": "2026-11-17T10:07:07+00:00",
       "url": "https://t.me/OzonSellerAPI/729",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/320",
-      "title": "🏆 Знакомьтесь: финалисты «20 до 20»",
-      "date": "2026-11-16T16:30:29+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/320",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3356",
-      "title": "🧮 Как вырасти из самозанятости и не разориться на налогах",
-      "date": "2026-11-16T15:29:35+00:00",
-      "url": "https://t.me/ozonmarketplace/3356",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonsellerapi/728",
-      "title": "Напоминаем об актуальных сроках жизни ключей Seller API",
-      "date": "2026-11-16T11:01:22+00:00",
-      "url": "https://t.me/OzonSellerAPI/728",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/727",
-      "title": "Device Code Flow: авторизация для десктопных и серверных приложений",
-      "date": "2026-11-16T08:47:07+00:00",
-      "url": "https://t.me/OzonSellerAPI/727",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/726",
-      "title": "/v1/product/mismatches/list: Добавили бета-метод для получения информации о несоответствиях характеристик товаров.",
-      "date": "2026-11-16T08:46:58+00:00",
-      "url": "https://t.me/OzonSellerAPI/726",
       "source": "seller_api_channel"
     }
   ]
