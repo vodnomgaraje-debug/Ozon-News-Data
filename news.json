@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-15T02:11:24.314259+00:00",
+  "last_successful_check": "2026-12-16T02:28:33.892423+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3414",
+      "title": "🕓 Как работаем в новогодние праздники",
+      "date": "2026-12-15T15:06:38+00:00",
+      "url": "https://t.me/ozonmarketplace/3414",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/365",
+      "title": "🎄 Немного новогоднего волшебства",
+      "date": "2026-12-15T14:08:33+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/365",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3413",
+      "title": "🎁 500 000 ₽ на рекламу, эквайринг без комиссии, логистика за 1 ₽ и не только",
+      "date": "2026-12-15T11:42:28+00:00",
+      "url": "https://t.me/ozonmarketplace/3413",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3412",
       "title": "👛 Когда отправим вам деньги в праздники",
