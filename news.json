@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-16T17:25:00.099243+00:00",
+  "last_successful_check": "2026-12-17T13:27:48.274359+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,20 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:bestsellermedia_ozon/368",
+      "title": "🏆 Победители второго сезона «20 до 20» уже здесь!",
+      "date": "2026-12-17T07:02:00+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/368",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3423",
+      "title": "🎉 Победители второго сезона «20 до 20» уже здесь!",
+      "date": "2026-12-17T07:01:15+00:00",
+      "url": "https://t.me/ozonmarketplace/3423",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3421",
       "title": "🎁 Новогодний стол накрыли, а что под ёлкой?",
@@ -539,27 +553,6 @@
       "date": "2026-11-17T13:54:57+00:00",
       "url": "https://t.me/bestsellermedia_ozon/321",
       "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/730",
-      "title": "В Seller API появилась поддержка пломбирования товаров FBS",
-      "date": "2026-11-17T12:39:41+00:00",
-      "url": "https://t.me/OzonSellerAPI/730",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3357",
-      "title": "📆 FBS: время на отгрузку начнёт учитывать все дни недели",
-      "date": "2026-11-17T11:37:51+00:00",
-      "url": "https://t.me/ozonmarketplace/3357",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonsellerapi/729",
-      "title": "Переход на метод /v2/product/certificate/products/list",
-      "date": "2026-11-17T10:07:07+00:00",
-      "url": "https://t.me/OzonSellerAPI/729",
-      "source": "seller_api_channel"
     }
   ]
 }
