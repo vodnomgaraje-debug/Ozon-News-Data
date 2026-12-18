@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-17T13:27:48.274359+00:00",
+  "last_successful_check": "2026-12-18T13:00:25.190724+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,34 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3425",
+      "title": "⚡️ Подключите Ozon Доставку и получите экстремально высокую скидку",
+      "date": "2026-12-18T11:37:35+00:00",
+      "url": "https://t.me/ozonmarketplace/3425",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/753",
+      "title": "Отключение «лесенки скидок» в Seller API",
+      "date": "2026-12-18T08:34:46+00:00",
+      "url": "https://t.me/OzonSellerAPI/753",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/752",
+      "title": "Упрощенный процесс сборки отправлений с обязательной маркировкой без печати этикетки",
+      "date": "2026-12-17T14:57:01+00:00",
+      "url": "https://t.me/OzonSellerAPI/752",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3424",
+      "title": "📦 FBS: будем делать предзаказы на выходные",
+      "date": "2026-12-17T14:25:17+00:00",
+      "url": "https://t.me/ozonmarketplace/3424",
+      "source": "telegram"
+    },
     {
       "id": "telegram:bestsellermedia_ozon/368",
       "title": "🏆 Победители второго сезона «20 до 20» уже здесь!",
@@ -524,34 +552,6 @@
       "title": "🫂 «В идеале нас вообще не должно быть»: честный разговор о работе фонда по системной поддержке людей с аутизмом",
       "date": "2026-11-18T13:58:54+00:00",
       "url": "https://t.me/bestsellermedia_ozon/322",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/732",
-      "title": "Новые методы получения отчетов о реализации в Seller API",
-      "date": "2026-11-18T11:56:15+00:00",
-      "url": "https://t.me/OzonSellerAPI/732",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3358",
-      "title": "🎉 Встречайте финалистов конкурса «20 до 20»!",
-      "date": "2026-11-18T10:52:08+00:00",
-      "url": "https://t.me/ozonmarketplace/3358",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonsellerapi/731",
-      "title": "/v1/finance/realization/posting: Метод устаревает и будет отключён 17 января 2027 года. Переключитесь на /v1/report/finance/realization/list, /v1/report/finance/realization/number/",
-      "date": "2026-11-18T06:32:38+00:00",
-      "url": "https://t.me/OzonSellerAPI/731",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/321",
-      "title": "👕 Ozon Fashion Day: большая онлайн-встреча о fashion-продажах",
-      "date": "2026-11-17T13:54:57+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/321",
       "source": "bestseller_channel"
     }
   ]
