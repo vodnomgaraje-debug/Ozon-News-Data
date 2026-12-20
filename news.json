@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-19T12:30:51.885657+00:00",
+  "last_successful_check": "2026-12-20T12:37:17.057738+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -518,20 +518,6 @@
       "date": "2026-11-20T14:51:23+00:00",
       "url": "https://t.me/bestsellermedia_ozon/331",
       "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3371",
-      "title": "👕 Запускаем конкурс «Время Fashion» для тех, кто продаёт одежду, обувь и аксессуары",
-      "date": "2026-11-20T08:02:13+00:00",
-      "url": "https://t.me/ozonmarketplace/3371",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonsellerapi/733",
-      "title": "/v1/carriage/act-discrepancy/pdf; /v1/posting/cutoff/set: Обновили описание методов.",
-      "date": "2026-11-20T06:31:21+00:00",
-      "url": "https://t.me/OzonSellerAPI/733",
-      "source": "seller_api_channel"
     }
   ]
 }
