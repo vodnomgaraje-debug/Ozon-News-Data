@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-20T12:37:17.057738+00:00",
+  "last_successful_check": "2026-12-21T15:47:15.924045+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3432",
+      "title": "⚠️ Успейте получить страховые выплаты в этом году",
+      "date": "2026-12-21T14:38:18+00:00",
+      "url": "https://t.me/ozonmarketplace/3432",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3429",
+      "title": "🪙 Как кросс-докинг поможет сократить расходы",
+      "date": "2026-12-21T10:26:15+00:00",
+      "url": "https://t.me/ozonmarketplace/3429",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3428",
+      "title": "🎁 Наш новогодний стол стал ещё щедрее — забирайте новые подарки!",
+      "date": "2026-12-21T08:02:54+00:00",
+      "url": "https://t.me/ozonmarketplace/3428",
+      "source": "telegram"
+    },
     {
       "id": "telegram:bestsellermedia_ozon/369",
       "title": "✨ Где вы сами себе мешаете: 10 промптов для разбора ошибок с ИИ — от бюджета до рабочих процессов",
@@ -511,13 +532,6 @@
       "date": "2026-11-23T08:34:51+00:00",
       "url": "https://t.me/OzonSellerAPI/734",
       "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/331",
-      "title": "🫩 Почему вы устали к обеду и как перестать работать на корзину",
-      "date": "2026-11-20T14:51:23+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/331",
-      "source": "bestseller_channel"
     }
   ]
 }
