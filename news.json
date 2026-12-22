@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-21T15:47:15.924045+00:00",
+  "last_successful_check": "2026-12-22T14:21:12.058950+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:bestsellermedia_ozon/370",
+      "title": "✨ Что обсуждали и покупали в 2026 году",
+      "date": "2026-12-22T13:13:42+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/370",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3434",
+      "title": "📦 FBO и FBS: можете устанавливать пломбы на товары",
+      "date": "2026-12-22T13:07:05+00:00",
+      "url": "https://t.me/ozonmarketplace/3434",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3433",
+      "title": "⚡️ Успейте присоединиться к розыгрышу от Ozon Заботы и выиграть призы для бизнеса",
+      "date": "2026-12-22T08:00:09+00:00",
+      "url": "https://t.me/ozonmarketplace/3433",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3432",
       "title": "⚠️ Успейте получить страховые выплаты в этом году",
