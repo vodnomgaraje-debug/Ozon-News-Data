@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-22T14:21:12.058950+00:00",
+  "last_successful_check": "2026-12-23T14:01:45.059892+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,34 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3436",
+      "title": "👍 Запустили «Стартовый» тариф на продажу: 15% на всё",
+      "date": "2026-12-23T12:33:09+00:00",
+      "url": "https://t.me/ozonmarketplace/3436",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/754",
+      "title": "/v1/fbp/act-from/create; /v1/fbp/act-from/get: Добавили параметр language в запрос метода.",
+      "date": "2026-12-23T08:45:39+00:00",
+      "url": "https://t.me/OzonSellerAPI/754",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/371",
+      "title": "🎁 План на каникулы — собрать ПВЗ Ozon",
+      "date": "2026-12-23T08:30:13+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/371",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3435",
+      "title": "📃 Дарите сертификаты Ozon для бизнеса коллегам и партнёрам",
+      "date": "2026-12-23T08:00:49+00:00",
+      "url": "https://t.me/ozonmarketplace/3435",
+      "source": "telegram"
+    },
     {
       "id": "telegram:bestsellermedia_ozon/370",
       "title": "✨ Что обсуждали и покупали в 2026 году",
@@ -531,27 +559,6 @@
       "title": "/v3/product/list: 7 декабря 2026 года отключим параметр result.total в ответе метода. Переключитесь на result.total_items.",
       "date": "2026-11-24T07:40:37+00:00",
       "url": "https://t.me/OzonSellerAPI/737",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/736",
-      "title": "Обратите внимание: поле total в ответах ряда методов устарело. С 7 декабря 2026 года вместо него используйте total_items.",
-      "date": "2026-11-23T11:53:58+00:00",
-      "url": "https://t.me/OzonSellerAPI/736",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/735",
-      "title": "Опрос от Ozon: как вы работаете с Seller API и используете ли ИИ",
-      "date": "2026-11-23T10:03:24+00:00",
-      "url": "https://t.me/OzonSellerAPI/735",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/734",
-      "title": "Вебинар: Обновления витрины «Сервисы для бизнеса»",
-      "date": "2026-11-23T08:34:51+00:00",
-      "url": "https://t.me/OzonSellerAPI/734",
       "source": "seller_api_channel"
     }
   ]
