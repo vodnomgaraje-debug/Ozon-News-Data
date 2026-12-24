@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-23T14:01:45.059892+00:00",
+  "last_successful_check": "2026-12-24T14:05:03.524237+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3438",
+      "title": "🏆 Всем участникам 150 000 ₽ на рекламу — успейте до 30 декабря",
+      "date": "2026-12-24T13:20:13+00:00",
+      "url": "https://t.me/ozonmarketplace/3438",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/372",
+      "title": "Если вы ждали знака, то вот сразу 12",
+      "date": "2026-12-24T10:50:41+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/372",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3437",
+      "title": "🎉 Собрали сюрпризы со всей России — забирайте подарки с новогоднего стола!",
+      "date": "2026-12-24T08:30:09+00:00",
+      "url": "https://t.me/ozonmarketplace/3437",
+      "source": "telegram"
+    },
     {
       "id": "telegram:ozonmarketplace/3436",
       "title": "👍 Запустили «Стартовый» тариф на продажу: 15% на всё",
@@ -532,34 +553,6 @@
       "date": "2026-11-25T10:35:55+00:00",
       "url": "https://t.me/ozonmarketplace/3376",
       "source": "telegram"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/337",
-      "title": "😎 Что такое «аура», почему все уходят в «тильт» и как расшифровать слова нового поколения",
-      "date": "2026-11-24T12:26:31+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/337",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3375",
-      "title": "📃 Документы о происшествиях: списания, описи и справки",
-      "date": "2026-11-24T12:05:54+00:00",
-      "url": "https://t.me/ozonmarketplace/3375",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/336",
-      "title": "— Эта конфа полный лейм. Вокруг куча нормисов, прайм прошёл. Пойдём отсюда, а то я в тильте уже.",
-      "date": "2026-11-24T09:14:25+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/336",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/737",
-      "title": "/v3/product/list: 7 декабря 2026 года отключим параметр result.total в ответе метода. Переключитесь на result.total_items.",
-      "date": "2026-11-24T07:40:37+00:00",
-      "url": "https://t.me/OzonSellerAPI/737",
-      "source": "seller_api_channel"
     }
   ]
 }
