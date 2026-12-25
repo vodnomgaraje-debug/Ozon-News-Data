@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-24T14:05:03.524237+00:00",
+  "last_successful_check": "2026-12-25T14:01:46.021516+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonsellerapi/755",
+      "title": "Параметр is_preorder в методах Seller API",
+      "date": "2026-12-25T13:06:14+00:00",
+      "url": "https://t.me/OzonSellerAPI/755",
+      "source": "seller_api_channel"
+    },
+    {
+      "id": "telegram:ozonmarketplace/3439",
+      "title": "➗ FBS: про скидку за доп. отгрузку в СЦ",
+      "date": "2026-12-25T11:00:16+00:00",
+      "url": "https://t.me/ozonmarketplace/3439",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/373",
+      "title": "🪄 Торжественно клянусь, что замышляю отложить все дела",
+      "date": "2026-12-25T08:11:11+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/373",
+      "source": "bestseller_channel"
+    },
     {
       "id": "telegram:ozonmarketplace/3438",
       "title": "🏆 Всем участникам 150 000 ₽ на рекламу — успейте до 30 декабря",
@@ -539,20 +560,6 @@
       "date": "2026-11-26T07:03:04+00:00",
       "url": "https://t.me/OzonSellerAPI/738",
       "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3377",
-      "title": "📃 Готовы справки для получения льгот в банках",
-      "date": "2026-11-25T13:09:30+00:00",
-      "url": "https://t.me/ozonmarketplace/3377",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3376",
-      "title": "🏪 FBO: снизили тарифы за перемещение",
-      "date": "2026-11-25T10:35:55+00:00",
-      "url": "https://t.me/ozonmarketplace/3376",
-      "source": "telegram"
     }
   ]
 }
