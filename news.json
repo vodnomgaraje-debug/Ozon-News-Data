@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-26T13:26:56.270845+00:00",
+  "last_successful_check": "2026-12-27T13:38:18.398550+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -545,20 +545,6 @@
       "title": "🎉 5 статей для тех, у кого сегодня праздник",
       "date": "2026-11-27T14:08:03+00:00",
       "url": "https://t.me/bestsellermedia_ozon/342",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3379",
-      "title": "✨ Ещё больше бонусов для fashion-продавцов",
-      "date": "2026-11-27T12:41:45+00:00",
-      "url": "https://t.me/ozonmarketplace/3379",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/338",
-      "title": "❄️ Прогноз для предпринимателей на ближайшие три месяца: ожидается резкое потепление в деловых связях и осадки в виде свежих идей",
-      "date": "2026-11-26T15:17:49+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/338",
       "source": "bestseller_channel"
     }
   ]
