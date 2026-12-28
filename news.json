@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-27T13:38:18.398550+00:00",
+  "last_successful_check": "2026-12-28T16:57:10.283579+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,20 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3442",
+      "title": "⚡️ Проверьте предновогодний список дел: вы уже забрали свои подарки?",
+      "date": "2026-12-28T08:01:04+00:00",
+      "url": "https://t.me/ozonmarketplace/3442",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:ozonsellerapi/757",
+      "title": "Обновления Seller API: /oauth2/token и цена реализации в постингах",
+      "date": "2026-12-28T07:02:07+00:00",
+      "url": "https://t.me/OzonSellerAPI/757",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:ozonsellerapi/756",
       "title": "/v4/posting/fbs/unfulfilled/list; /v4/posting/fbs/list: Добавили параметры postings.tariffication_fact и postings.tariffication_tariffs в ответ методов.",
@@ -532,20 +546,6 @@
       "date": "2026-11-29T08:01:33+00:00",
       "url": "https://t.me/ozonmarketplace/3382",
       "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3380",
-      "title": "📆 Зима в деловом режиме: где качать навыки и связи",
-      "date": "2026-11-27T14:12:08+00:00",
-      "url": "https://t.me/ozonmarketplace/3380",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/342",
-      "title": "🎉 5 статей для тех, у кого сегодня праздник",
-      "date": "2026-11-27T14:08:03+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/342",
-      "source": "bestseller_channel"
     }
   ]
 }
