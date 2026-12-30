@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2026-12-29T15:13:46.749025+00:00",
+  "last_successful_check": "2026-12-30T14:31:38.809051+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -15,6 +15,27 @@
     }
   },
   "items": [
+    {
+      "id": "telegram:ozonmarketplace/3445",
+      "title": "🎁 Два вопроса декабря",
+      "date": "2026-12-30T08:01:51+00:00",
+      "url": "https://t.me/ozonmarketplace/3445",
+      "source": "telegram"
+    },
+    {
+      "id": "telegram:bestsellermedia_ozon/377",
+      "title": "🎁 Два вопроса декабря",
+      "date": "2026-12-30T08:00:16+00:00",
+      "url": "https://t.me/bestsellermedia_ozon/377",
+      "source": "bestseller_channel"
+    },
+    {
+      "id": "telegram:ozonsellerapi/758",
+      "title": "/v2/products/stocks: Обновили описание параметра stocks.product_id в запросе метода.",
+      "date": "2026-12-30T02:53:07+00:00",
+      "url": "https://t.me/OzonSellerAPI/758",
+      "source": "seller_api_channel"
+    },
     {
       "id": "telegram:ozonmarketplace/3444",
       "title": "✍️ Дед Мороз записывает видеосообщение",
@@ -539,20 +560,6 @@
       "date": "2026-12-01T10:54:18+00:00",
       "url": "https://t.me/OzonSellerAPI/740",
       "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/739",
-      "title": "Аутентификация сервисных приложений через Client Credentials Flow",
-      "date": "2026-11-30T12:56:01+00:00",
-      "url": "https://t.me/OzonSellerAPI/739",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3383",
-      "title": "⚡️ Терминал за 0 ₽ и комиссия 0% на месяц",
-      "date": "2026-11-30T10:05:03+00:00",
-      "url": "https://t.me/ozonmarketplace/3383",
-      "source": "telegram"
     }
   ]
 }
