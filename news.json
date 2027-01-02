@@ -1,5 +1,5 @@
 {
-  "last_successful_check": "2027-01-01T15:09:22.163766+00:00",
+  "last_successful_check": "2027-01-02T13:54:21.481102+00:00",
   "source_status": {
     "telegram": {
       "success": true,
@@ -469,48 +469,6 @@
       "date": "2026-12-03T14:30:45+00:00",
       "url": "https://t.me/ozonmarketplace/3395",
       "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonsellerapi/744",
-      "title": "/v2/analytics/stock_on_warehouses: Метод устаревает и будет отключён 28 декабря 2026. Переключитесь на /v1/analytics/stocks.",
-      "date": "2026-12-03T12:33:23+00:00",
-      "url": "https://t.me/OzonSellerAPI/744",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:ozonsellerapi/742",
-      "title": "Опрос от Ozon: как вы работаете с Seller API и используете ли ИИ",
-      "date": "2026-12-03T10:59:16+00:00",
-      "url": "https://t.me/OzonSellerAPI/742",
-      "source": "seller_api_channel"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/351",
-      "title": "✨ Одна профессия, в которой умещается столько талантов",
-      "date": "2026-12-03T08:02:48+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/351",
-      "source": "bestseller_channel"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3393",
-      "title": "Для покупателя онлайн-шопинг — это пара кликов. А для вас — сотни решений и задач каждый день.",
-      "date": "2026-12-03T08:00:09+00:00",
-      "url": "https://t.me/ozonmarketplace/3393",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:ozonmarketplace/3392",
-      "title": "⚡️ «Ингосстрах» запустил вторую волну выплат за повреждённые товары Страховая компания начала переводить деньги продавцам, чьи товары пострадали на наших объектах в Махачкале, Орен",
-      "date": "2026-12-02T16:16:54+00:00",
-      "url": "https://t.me/ozonmarketplace/3392",
-      "source": "telegram"
-    },
-    {
-      "id": "telegram:bestsellermedia_ozon/350",
-      "title": "🏆 Эксперты назвали «нишевый» словом 2026 года",
-      "date": "2026-12-02T15:42:50+00:00",
-      "url": "https://t.me/bestsellermedia_ozon/350",
-      "source": "bestseller_channel"
     }
   ]
 }
